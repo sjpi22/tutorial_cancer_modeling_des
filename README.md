@@ -34,7 +34,7 @@ coding framework described in the following publication:
 > Transparency in Decision
 > Modeling](https://link.springer.com/article/10.1007/s40273-019-00837-x).
 > [PharmacoEconomics](https://www.springer.com/journal/40273),
-> 2190;37(11):1329–1339. <https://doi.org/10.1007/s40273-019-00837-x>
+> 2019;37(11):1329–1339. <https://doi.org/10.1007/s40273-019-00837-x>
 
 A description of the folders in the repository:
 
@@ -118,38 +118,38 @@ tf$constant("Hello TensorFlow!")
 ```
 
 6.  Modify the analysis scripts and data inputs as needed. You may refer
-    to the [manuscript](https://doi.org/10.1007/s40273-025-01571-3)
+    to the [manuscript](https://doi.org/10.1101/2025.05.12.25327470)
     appendix for guidance on adapting the model.
 
 ## Citation
 
-If you use this code or find it helpful, you can cite our manuscript using
-the following bibliographic reference (Vancouver style) or BibTeX entry:
+If you use this code or find it helpful, you can cite our preprint using
+the following bibliographic reference (Vancouver style) or BibTeX entry
+(don’t forget to update the ‘last accessed’ date):
 
-> Pi S, Rutter C, Pineda-Antunez C, Chen JH, Goldhaber-Fiebert JD,
-> Alarid-Escudero F. Discrete-Event Simulation Modeling Framework for Cancer
-> Interventions and Population Health in R (DESCIPHR): An Open-Source
-> Pipeline. PharmacoEconomics. 2026 Apr;44(4):409–27.
-> doi:10.1007/s40273-025-01571-3
-
+> Pi S, Rutter CM, Pineda-Antunez C, Chen JH, Goldhaber-Fiebert JD,
+> Alarid-Escudero F. Discrete-Event Simulation Modeling Framework for
+> Cancer Interventions and Population Health in R (DESCIPHR): An
+> Open-Source Pipeline. PharmacoEconomics. 2026 Apr;44(4):409–27.
+> <doi:10.1007/s40273-025-01571-3>
 
 ``` bibtex
 @article{pi_discrete-event_2026,
-	author = {Pi, Selina and Rutter, Carolyn M. and Pineda-Antunez, Carlos and Chen, Jonathan H. and Goldhaber-Fiebert, Jeremy D. and Alarid-Escudero, Fernando},
-	doi = {10.1007/s40273-025-01571-3},
-	isbn = {1179-2027},
-	journal = {PharmacoEconomics},
-	number = {4},
-	pages = {409--427},
-	title = {Discrete-Event Simulation Modeling Framework for Cancer Interventions and Population Health in R (DESCIPHR): An Open-Source Pipeline},
-	url = {https://doi.org/10.1007/s40273-025-01571-3},
-	volume = {44},
-	year = {2026}
+    author = {Pi, Selina and Rutter, Carolyn M. and Pineda-Antunez, Carlos and Chen, Jonathan H. and Goldhaber-Fiebert, Jeremy D. and Alarid-Escudero, Fernando},
+    doi = {10.1007/s40273-025-01571-3},
+    issn = {1170-7690, 1179-2027},
+    journal = {PharmacoEconomics},
+    number = {4},
+    pages = {409--427},
+    title = {Discrete-Event Simulation Modeling Framework for Cancer Interventions and Population Health in R (DESCIPHR): An Open-Source Pipeline},
+    url = {https://doi.org/10.1007/s40273-025-01571-3},
+    volume = {44},
+    year = {2026}
 }
 ```
 
 You can reference the code by writing “we based our analysis using the R
-code from Pi S et al. (2026).” If you adapted the code, you should
+code from Pi S et al. (2026).” If you adapted the code, you should
 indicate “Adapted from:” or “Based on” so it is understood that you
 modified the code. For more information on how to cite computer code, we
 refer the user to review [Writing Code (from MIT Research
@@ -173,7 +173,7 @@ to calibrate, please also cite:
 and
 
 > Pineda-Antunez C, Seguin C, van Duuren LA, Knudsen AB, Davidi B,
-> Nascimento de Lima P, et al. Emulator-Based Bayesian Calibration of
+> Nascimento de Lima P, et al. Emulator-Based Bayesian Calibration of
 > the CISNET Colorectal Cancer Models. Med Decis Making. 2024 Jul
 > 1;44(5):543–53.
 

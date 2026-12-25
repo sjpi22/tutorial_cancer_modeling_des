@@ -1,0 +1,39 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: DESCIPHR
+message: 'If you use this software, please cite the article below.'
+type: software
+authors:
+  - given-names: Selina
+    family-names: Pi
+    email: sjpi@stanford.edu
+    orcid: 'https://orcid.org/0000-0002-9940-1925'
+  - given-names: Fernando
+    family-names: Alarid-Escudero
+    email: falarid@stanford.edu
+  - given-names: Carolyn M
+    family-names: Rutter
+    email: crutter@fredhutch.org
+  - given-names: Carlos
+    family-names: Pineda-Antunez
+    email: cpinedaa@uw.edu
+  - family-names: Chen
+    given-names: Jonathan H.
+    email: jonc101@stanford.edu
+  - given-names: Jeremy D.
+    family-names: Goldhaber-Fiebert
+    email: jeremygf@stanford.edu
+identifiers:
+  - type: doi
+    value: 10.1007/s40273-025-01571-3
+repository-code: 'https://github.com/sjpi22/tutorial_cancer_modeling_des'
+abstract: >-
+  This GitHub repository is the companion codebase to our
+  manuscript on the Discrete-Event Simulation Modeling
+  Framework for Cancer Interventions and Population Health
+  in R (DESCIPHR) modeling pipeline. Together, they serve as
+  a tutorial on building, calibrating, and applying a
+  discrete-event simulation cancer model.
+license: MIT
